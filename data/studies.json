@@ -1,0 +1,2692 @@
+[
+  {
+    "id": "prog-0001-study-1",
+    "programId": "prog-0001",
+    "name": "Study 1",
+    "enrollmentTarget": 62,
+    "enrollmentActual": 59,
+    "status": "Planned",
+    "startDate": "2023-03-14",
+    "estimatedCompletionDate": "2027-04-11"
+  },
+  {
+    "id": "prog-0001-study-2",
+    "programId": "prog-0001",
+    "name": "Study 2",
+    "enrollmentTarget": 69,
+    "enrollmentActual": 93,
+    "status": "Enrolling",
+    "startDate": "2022-03-25",
+    "estimatedCompletionDate": "2026-09-18"
+  },
+  {
+    "id": "prog-0001-study-3",
+    "programId": "prog-0001",
+    "name": "Study 3",
+    "enrollmentTarget": 401,
+    "enrollmentActual": 95,
+    "status": "Completed",
+    "startDate": "2023-05-30",
+    "estimatedCompletionDate": "2026-08-21"
+  },
+  {
+    "id": "prog-0002-study-1",
+    "programId": "prog-0002",
+    "name": "Study 1",
+    "enrollmentTarget": 247,
+    "enrollmentActual": 10,
+    "status": "Planned",
+    "startDate": "2023-12-06",
+    "estimatedCompletionDate": "2025-11-14"
+  },
+  {
+    "id": "prog-0002-study-2",
+    "programId": "prog-0002",
+    "name": "Study 2",
+    "enrollmentTarget": 361,
+    "enrollmentActual": 160,
+    "status": "Completed",
+    "startDate": "2023-12-17",
+    "estimatedCompletionDate": "2026-08-25"
+  },
+  {
+    "id": "prog-0002-study-3",
+    "programId": "prog-0002",
+    "name": "Study 3",
+    "enrollmentTarget": 320,
+    "enrollmentActual": 166,
+    "status": "Completed",
+    "startDate": "2021-12-07",
+    "estimatedCompletionDate": "2027-06-28"
+  },
+  {
+    "id": "prog-0002-study-4",
+    "programId": "prog-0002",
+    "name": "Study 4",
+    "enrollmentTarget": 51,
+    "enrollmentActual": 51,
+    "status": "Enrolling",
+    "startDate": "2023-11-16",
+    "estimatedCompletionDate": "2026-10-10"
+  },
+  {
+    "id": "prog-0003-study-1",
+    "programId": "prog-0003",
+    "name": "Study 1",
+    "enrollmentTarget": 51,
+    "enrollmentActual": 20,
+    "status": "Completed",
+    "startDate": "2022-11-16",
+    "estimatedCompletionDate": "2026-03-03"
+  },
+  {
+    "id": "prog-0003-study-2",
+    "programId": "prog-0003",
+    "name": "Study 2",
+    "enrollmentTarget": 238,
+    "enrollmentActual": 203,
+    "status": "Planned",
+    "startDate": "2023-06-08",
+    "estimatedCompletionDate": "2027-02-27"
+  },
+  {
+    "id": "prog-0004-study-1",
+    "programId": "prog-0004",
+    "name": "Study 1",
+    "enrollmentTarget": 141,
+    "enrollmentActual": 158,
+    "status": "Planned",
+    "startDate": "2022-07-16",
+    "estimatedCompletionDate": "2025-02-12"
+  },
+  {
+    "id": "prog-0004-study-2",
+    "programId": "prog-0004",
+    "name": "Study 2",
+    "enrollmentTarget": 345,
+    "enrollmentActual": 124,
+    "status": "Completed",
+    "startDate": "2021-04-26",
+    "estimatedCompletionDate": "2027-06-09"
+  },
+  {
+    "id": "prog-0004-study-3",
+    "programId": "prog-0004",
+    "name": "Study 3",
+    "enrollmentTarget": 216,
+    "enrollmentActual": 257,
+    "status": "On Hold",
+    "startDate": "2022-12-08",
+    "estimatedCompletionDate": "2026-09-26"
+  },
+  {
+    "id": "prog-0005-study-1",
+    "programId": "prog-0005",
+    "name": "Study 1",
+    "enrollmentTarget": 85,
+    "enrollmentActual": 13,
+    "status": "On Hold",
+    "startDate": "2023-02-02",
+    "estimatedCompletionDate": "2025-12-31"
+  },
+  {
+    "id": "prog-0005-study-2",
+    "programId": "prog-0005",
+    "name": "Study 2",
+    "enrollmentTarget": 192,
+    "enrollmentActual": 97,
+    "status": "On Hold",
+    "startDate": "2022-09-04",
+    "estimatedCompletionDate": "2025-05-24"
+  },
+  {
+    "id": "prog-0005-study-3",
+    "programId": "prog-0005",
+    "name": "Study 3",
+    "enrollmentTarget": 210,
+    "enrollmentActual": 168,
+    "status": "Active",
+    "startDate": "2023-08-22",
+    "estimatedCompletionDate": "2026-08-22"
+  },
+  {
+    "id": "prog-0006-study-1",
+    "programId": "prog-0006",
+    "name": "Study 1",
+    "enrollmentTarget": 194,
+    "enrollmentActual": 1,
+    "status": "Planned",
+    "startDate": "2021-04-03",
+    "estimatedCompletionDate": "2027-04-30"
+  },
+  {
+    "id": "prog-0006-study-2",
+    "programId": "prog-0006",
+    "name": "Study 2",
+    "enrollmentTarget": 56,
+    "enrollmentActual": 79,
+    "status": "On Hold",
+    "startDate": "2022-03-31",
+    "estimatedCompletionDate": "2026-02-16"
+  },
+  {
+    "id": "prog-0006-study-3",
+    "programId": "prog-0006",
+    "name": "Study 3",
+    "enrollmentTarget": 101,
+    "enrollmentActual": 45,
+    "status": "Planned",
+    "startDate": "2021-04-21",
+    "estimatedCompletionDate": "2026-07-06"
+  },
+  {
+    "id": "prog-0006-study-4",
+    "programId": "prog-0006",
+    "name": "Study 4",
+    "enrollmentTarget": 196,
+    "enrollmentActual": 186,
+    "status": "Planned",
+    "startDate": "2023-12-14",
+    "estimatedCompletionDate": "2026-02-19"
+  },
+  {
+    "id": "prog-0007-study-1",
+    "programId": "prog-0007",
+    "name": "Study 1",
+    "enrollmentTarget": 443,
+    "enrollmentActual": 144,
+    "status": "On Hold",
+    "startDate": "2023-04-20",
+    "estimatedCompletionDate": "2025-12-11"
+  },
+  {
+    "id": "prog-0007-study-2",
+    "programId": "prog-0007",
+    "name": "Study 2",
+    "enrollmentTarget": 440,
+    "enrollmentActual": 13,
+    "status": "Planned",
+    "startDate": "2022-09-11",
+    "estimatedCompletionDate": "2027-07-15"
+  },
+  {
+    "id": "prog-0007-study-3",
+    "programId": "prog-0007",
+    "name": "Study 3",
+    "enrollmentTarget": 191,
+    "enrollmentActual": 110,
+    "status": "Enrolling",
+    "startDate": "2022-10-21",
+    "estimatedCompletionDate": "2025-01-09"
+  },
+  {
+    "id": "prog-0007-study-4",
+    "programId": "prog-0007",
+    "name": "Study 4",
+    "enrollmentTarget": 206,
+    "enrollmentActual": 155,
+    "status": "Active",
+    "startDate": "2022-05-03",
+    "estimatedCompletionDate": "2026-11-19"
+  },
+  {
+    "id": "prog-0007-study-5",
+    "programId": "prog-0007",
+    "name": "Study 5",
+    "enrollmentTarget": 370,
+    "enrollmentActual": 380,
+    "status": "Completed",
+    "startDate": "2021-02-28",
+    "estimatedCompletionDate": "2025-10-23"
+  },
+  {
+    "id": "prog-0008-study-1",
+    "programId": "prog-0008",
+    "name": "Study 1",
+    "enrollmentTarget": 421,
+    "enrollmentActual": 2,
+    "status": "Enrolling",
+    "startDate": "2023-03-23",
+    "estimatedCompletionDate": "2027-04-01"
+  },
+  {
+    "id": "prog-0008-study-2",
+    "programId": "prog-0008",
+    "name": "Study 2",
+    "enrollmentTarget": 420,
+    "enrollmentActual": 224,
+    "status": "Active",
+    "startDate": "2021-06-13",
+    "estimatedCompletionDate": "2025-03-07"
+  },
+  {
+    "id": "prog-0008-study-3",
+    "programId": "prog-0008",
+    "name": "Study 3",
+    "enrollmentTarget": 124,
+    "enrollmentActual": 89,
+    "status": "Enrolling",
+    "startDate": "2021-02-06",
+    "estimatedCompletionDate": "2027-04-28"
+  },
+  {
+    "id": "prog-0008-study-4",
+    "programId": "prog-0008",
+    "name": "Study 4",
+    "enrollmentTarget": 148,
+    "enrollmentActual": 196,
+    "status": "Planned",
+    "startDate": "2023-10-27",
+    "estimatedCompletionDate": "2026-06-12"
+  },
+  {
+    "id": "prog-0009-study-1",
+    "programId": "prog-0009",
+    "name": "Study 1",
+    "enrollmentTarget": 490,
+    "enrollmentActual": 214,
+    "status": "Planned",
+    "startDate": "2022-08-18",
+    "estimatedCompletionDate": "2026-07-12"
+  },
+  {
+    "id": "prog-0009-study-2",
+    "programId": "prog-0009",
+    "name": "Study 2",
+    "enrollmentTarget": 307,
+    "enrollmentActual": 164,
+    "status": "Enrolling",
+    "startDate": "2022-06-25",
+    "estimatedCompletionDate": "2025-09-15"
+  },
+  {
+    "id": "prog-0009-study-3",
+    "programId": "prog-0009",
+    "name": "Study 3",
+    "enrollmentTarget": 359,
+    "enrollmentActual": 321,
+    "status": "Active",
+    "startDate": "2023-10-15",
+    "estimatedCompletionDate": "2025-01-11"
+  },
+  {
+    "id": "prog-0010-study-1",
+    "programId": "prog-0010",
+    "name": "Study 1",
+    "enrollmentTarget": 272,
+    "enrollmentActual": 21,
+    "status": "Active",
+    "startDate": "2022-03-23",
+    "estimatedCompletionDate": "2026-01-19"
+  },
+  {
+    "id": "prog-0010-study-2",
+    "programId": "prog-0010",
+    "name": "Study 2",
+    "enrollmentTarget": 64,
+    "enrollmentActual": 16,
+    "status": "Active",
+    "startDate": "2023-01-05",
+    "estimatedCompletionDate": "2027-01-21"
+  },
+  {
+    "id": "prog-0010-study-3",
+    "programId": "prog-0010",
+    "name": "Study 3",
+    "enrollmentTarget": 132,
+    "enrollmentActual": 8,
+    "status": "Completed",
+    "startDate": "2021-08-29",
+    "estimatedCompletionDate": "2026-05-02"
+  },
+  {
+    "id": "prog-0010-study-4",
+    "programId": "prog-0010",
+    "name": "Study 4",
+    "enrollmentTarget": 448,
+    "enrollmentActual": 59,
+    "status": "Active",
+    "startDate": "2021-06-11",
+    "estimatedCompletionDate": "2027-02-09"
+  },
+  {
+    "id": "prog-0010-study-5",
+    "programId": "prog-0010",
+    "name": "Study 5",
+    "enrollmentTarget": 363,
+    "enrollmentActual": 202,
+    "status": "On Hold",
+    "startDate": "2022-04-01",
+    "estimatedCompletionDate": "2025-08-08"
+  },
+  {
+    "id": "prog-0011-study-1",
+    "programId": "prog-0011",
+    "name": "Study 1",
+    "enrollmentTarget": 481,
+    "enrollmentActual": 446,
+    "status": "Planned",
+    "startDate": "2021-12-19",
+    "estimatedCompletionDate": "2026-12-08"
+  },
+  {
+    "id": "prog-0011-study-2",
+    "programId": "prog-0011",
+    "name": "Study 2",
+    "enrollmentTarget": 129,
+    "enrollmentActual": 105,
+    "status": "Completed",
+    "startDate": "2023-08-04",
+    "estimatedCompletionDate": "2026-03-04"
+  },
+  {
+    "id": "prog-0011-study-3",
+    "programId": "prog-0011",
+    "name": "Study 3",
+    "enrollmentTarget": 116,
+    "enrollmentActual": 48,
+    "status": "Planned",
+    "startDate": "2021-10-28",
+    "estimatedCompletionDate": "2025-01-20"
+  },
+  {
+    "id": "prog-0011-study-4",
+    "programId": "prog-0011",
+    "name": "Study 4",
+    "enrollmentTarget": 99,
+    "enrollmentActual": 107,
+    "status": "On Hold",
+    "startDate": "2023-12-02",
+    "estimatedCompletionDate": "2025-08-23"
+  },
+  {
+    "id": "prog-0012-study-1",
+    "programId": "prog-0012",
+    "name": "Study 1",
+    "enrollmentTarget": 129,
+    "enrollmentActual": 85,
+    "status": "On Hold",
+    "startDate": "2022-12-14",
+    "estimatedCompletionDate": "2027-03-13"
+  },
+  {
+    "id": "prog-0012-study-2",
+    "programId": "prog-0012",
+    "name": "Study 2",
+    "enrollmentTarget": 358,
+    "enrollmentActual": 116,
+    "status": "Planned",
+    "startDate": "2021-06-30",
+    "estimatedCompletionDate": "2026-01-14"
+  },
+  {
+    "id": "prog-0012-study-3",
+    "programId": "prog-0012",
+    "name": "Study 3",
+    "enrollmentTarget": 149,
+    "enrollmentActual": 171,
+    "status": "Planned",
+    "startDate": "2023-08-17",
+    "estimatedCompletionDate": "2027-09-14"
+  },
+  {
+    "id": "prog-0012-study-4",
+    "programId": "prog-0012",
+    "name": "Study 4",
+    "enrollmentTarget": 184,
+    "enrollmentActual": 49,
+    "status": "Completed",
+    "startDate": "2021-10-16",
+    "estimatedCompletionDate": "2027-06-19"
+  },
+  {
+    "id": "prog-0012-study-5",
+    "programId": "prog-0012",
+    "name": "Study 5",
+    "enrollmentTarget": 347,
+    "enrollmentActual": 287,
+    "status": "On Hold",
+    "startDate": "2022-10-25",
+    "estimatedCompletionDate": "2026-06-30"
+  },
+  {
+    "id": "prog-0013-study-1",
+    "programId": "prog-0013",
+    "name": "Study 1",
+    "enrollmentTarget": 366,
+    "enrollmentActual": 1,
+    "status": "On Hold",
+    "startDate": "2021-02-16",
+    "estimatedCompletionDate": "2027-02-26"
+  },
+  {
+    "id": "prog-0013-study-2",
+    "programId": "prog-0013",
+    "name": "Study 2",
+    "enrollmentTarget": 369,
+    "enrollmentActual": 215,
+    "status": "Completed",
+    "startDate": "2021-10-23",
+    "estimatedCompletionDate": "2025-01-22"
+  },
+  {
+    "id": "prog-0014-study-1",
+    "programId": "prog-0014",
+    "name": "Study 1",
+    "enrollmentTarget": 238,
+    "enrollmentActual": 33,
+    "status": "Enrolling",
+    "startDate": "2021-11-14",
+    "estimatedCompletionDate": "2026-01-23"
+  },
+  {
+    "id": "prog-0014-study-2",
+    "programId": "prog-0014",
+    "name": "Study 2",
+    "enrollmentTarget": 476,
+    "enrollmentActual": 486,
+    "status": "Active",
+    "startDate": "2021-02-22",
+    "estimatedCompletionDate": "2025-12-24"
+  },
+  {
+    "id": "prog-0015-study-1",
+    "programId": "prog-0015",
+    "name": "Study 1",
+    "enrollmentTarget": 424,
+    "enrollmentActual": 298,
+    "status": "Completed",
+    "startDate": "2022-09-24",
+    "estimatedCompletionDate": "2025-12-05"
+  },
+  {
+    "id": "prog-0015-study-2",
+    "programId": "prog-0015",
+    "name": "Study 2",
+    "enrollmentTarget": 135,
+    "enrollmentActual": 125,
+    "status": "On Hold",
+    "startDate": "2021-05-21",
+    "estimatedCompletionDate": "2025-08-06"
+  },
+  {
+    "id": "prog-0015-study-3",
+    "programId": "prog-0015",
+    "name": "Study 3",
+    "enrollmentTarget": 90,
+    "enrollmentActual": 77,
+    "status": "Enrolling",
+    "startDate": "2023-11-26",
+    "estimatedCompletionDate": "2025-02-24"
+  },
+  {
+    "id": "prog-0015-study-4",
+    "programId": "prog-0015",
+    "name": "Study 4",
+    "enrollmentTarget": 191,
+    "enrollmentActual": 206,
+    "status": "Enrolling",
+    "startDate": "2023-08-24",
+    "estimatedCompletionDate": "2026-07-19"
+  },
+  {
+    "id": "prog-0015-study-5",
+    "programId": "prog-0015",
+    "name": "Study 5",
+    "enrollmentTarget": 495,
+    "enrollmentActual": 244,
+    "status": "Planned",
+    "startDate": "2023-07-13",
+    "estimatedCompletionDate": "2025-10-06"
+  },
+  {
+    "id": "prog-0016-study-1",
+    "programId": "prog-0016",
+    "name": "Study 1",
+    "enrollmentTarget": 382,
+    "enrollmentActual": 168,
+    "status": "Enrolling",
+    "startDate": "2023-11-05",
+    "estimatedCompletionDate": "2026-08-17"
+  },
+  {
+    "id": "prog-0016-study-2",
+    "programId": "prog-0016",
+    "name": "Study 2",
+    "enrollmentTarget": 336,
+    "enrollmentActual": 46,
+    "status": "Active",
+    "startDate": "2022-12-09",
+    "estimatedCompletionDate": "2027-03-20"
+  },
+  {
+    "id": "prog-0016-study-3",
+    "programId": "prog-0016",
+    "name": "Study 3",
+    "enrollmentTarget": 373,
+    "enrollmentActual": 401,
+    "status": "Completed",
+    "startDate": "2022-06-05",
+    "estimatedCompletionDate": "2026-12-31"
+  },
+  {
+    "id": "prog-0017-study-1",
+    "programId": "prog-0017",
+    "name": "Study 1",
+    "enrollmentTarget": 247,
+    "enrollmentActual": 110,
+    "status": "Enrolling",
+    "startDate": "2021-02-07",
+    "estimatedCompletionDate": "2025-03-04"
+  },
+  {
+    "id": "prog-0017-study-2",
+    "programId": "prog-0017",
+    "name": "Study 2",
+    "enrollmentTarget": 225,
+    "enrollmentActual": 185,
+    "status": "On Hold",
+    "startDate": "2021-03-29",
+    "estimatedCompletionDate": "2027-02-01"
+  },
+  {
+    "id": "prog-0017-study-3",
+    "programId": "prog-0017",
+    "name": "Study 3",
+    "enrollmentTarget": 302,
+    "enrollmentActual": 226,
+    "status": "Active",
+    "startDate": "2022-11-30",
+    "estimatedCompletionDate": "2025-05-06"
+  },
+  {
+    "id": "prog-0018-study-1",
+    "programId": "prog-0018",
+    "name": "Study 1",
+    "enrollmentTarget": 196,
+    "enrollmentActual": 56,
+    "status": "Completed",
+    "startDate": "2023-09-02",
+    "estimatedCompletionDate": "2027-05-03"
+  },
+  {
+    "id": "prog-0018-study-2",
+    "programId": "prog-0018",
+    "name": "Study 2",
+    "enrollmentTarget": 138,
+    "enrollmentActual": 179,
+    "status": "Active",
+    "startDate": "2022-04-12",
+    "estimatedCompletionDate": "2027-09-26"
+  },
+  {
+    "id": "prog-0018-study-3",
+    "programId": "prog-0018",
+    "name": "Study 3",
+    "enrollmentTarget": 250,
+    "enrollmentActual": 27,
+    "status": "Active",
+    "startDate": "2023-10-30",
+    "estimatedCompletionDate": "2025-12-02"
+  },
+  {
+    "id": "prog-0018-study-4",
+    "programId": "prog-0018",
+    "name": "Study 4",
+    "enrollmentTarget": 444,
+    "enrollmentActual": 283,
+    "status": "Completed",
+    "startDate": "2023-06-01",
+    "estimatedCompletionDate": "2027-10-18"
+  },
+  {
+    "id": "prog-0019-study-1",
+    "programId": "prog-0019",
+    "name": "Study 1",
+    "enrollmentTarget": 85,
+    "enrollmentActual": 110,
+    "status": "Enrolling",
+    "startDate": "2023-04-23",
+    "estimatedCompletionDate": "2025-11-28"
+  },
+  {
+    "id": "prog-0019-study-2",
+    "programId": "prog-0019",
+    "name": "Study 2",
+    "enrollmentTarget": 318,
+    "enrollmentActual": 71,
+    "status": "Completed",
+    "startDate": "2021-06-07",
+    "estimatedCompletionDate": "2026-06-06"
+  },
+  {
+    "id": "prog-0020-study-1",
+    "programId": "prog-0020",
+    "name": "Study 1",
+    "enrollmentTarget": 386,
+    "enrollmentActual": 9,
+    "status": "On Hold",
+    "startDate": "2021-02-27",
+    "estimatedCompletionDate": "2027-05-17"
+  },
+  {
+    "id": "prog-0020-study-2",
+    "programId": "prog-0020",
+    "name": "Study 2",
+    "enrollmentTarget": 280,
+    "enrollmentActual": 242,
+    "status": "Completed",
+    "startDate": "2022-04-21",
+    "estimatedCompletionDate": "2027-06-12"
+  },
+  {
+    "id": "prog-0020-study-3",
+    "programId": "prog-0020",
+    "name": "Study 3",
+    "enrollmentTarget": 67,
+    "enrollmentActual": 59,
+    "status": "Completed",
+    "startDate": "2022-07-19",
+    "estimatedCompletionDate": "2026-02-06"
+  },
+  {
+    "id": "prog-0020-study-4",
+    "programId": "prog-0020",
+    "name": "Study 4",
+    "enrollmentTarget": 419,
+    "enrollmentActual": 199,
+    "status": "Planned",
+    "startDate": "2022-11-22",
+    "estimatedCompletionDate": "2026-10-05"
+  },
+  {
+    "id": "prog-0020-study-5",
+    "programId": "prog-0020",
+    "name": "Study 5",
+    "enrollmentTarget": 365,
+    "enrollmentActual": 77,
+    "status": "Planned",
+    "startDate": "2022-03-16",
+    "estimatedCompletionDate": "2025-05-29"
+  },
+  {
+    "id": "prog-0021-study-1",
+    "programId": "prog-0021",
+    "name": "Study 1",
+    "enrollmentTarget": 118,
+    "enrollmentActual": 130,
+    "status": "Active",
+    "startDate": "2023-12-02",
+    "estimatedCompletionDate": "2025-01-23"
+  },
+  {
+    "id": "prog-0021-study-2",
+    "programId": "prog-0021",
+    "name": "Study 2",
+    "enrollmentTarget": 182,
+    "enrollmentActual": 121,
+    "status": "Planned",
+    "startDate": "2023-04-26",
+    "estimatedCompletionDate": "2026-10-25"
+  },
+  {
+    "id": "prog-0021-study-3",
+    "programId": "prog-0021",
+    "name": "Study 3",
+    "enrollmentTarget": 408,
+    "enrollmentActual": 325,
+    "status": "Active",
+    "startDate": "2023-10-31",
+    "estimatedCompletionDate": "2027-01-23"
+  },
+  {
+    "id": "prog-0022-study-1",
+    "programId": "prog-0022",
+    "name": "Study 1",
+    "enrollmentTarget": 354,
+    "enrollmentActual": 374,
+    "status": "Completed",
+    "startDate": "2021-08-06",
+    "estimatedCompletionDate": "2025-06-07"
+  },
+  {
+    "id": "prog-0022-study-2",
+    "programId": "prog-0022",
+    "name": "Study 2",
+    "enrollmentTarget": 378,
+    "enrollmentActual": 338,
+    "status": "Active",
+    "startDate": "2021-04-22",
+    "estimatedCompletionDate": "2027-06-07"
+  },
+  {
+    "id": "prog-0022-study-3",
+    "programId": "prog-0022",
+    "name": "Study 3",
+    "enrollmentTarget": 285,
+    "enrollmentActual": 260,
+    "status": "On Hold",
+    "startDate": "2022-10-18",
+    "estimatedCompletionDate": "2027-06-21"
+  },
+  {
+    "id": "prog-0022-study-4",
+    "programId": "prog-0022",
+    "name": "Study 4",
+    "enrollmentTarget": 412,
+    "enrollmentActual": 12,
+    "status": "Active",
+    "startDate": "2023-09-30",
+    "estimatedCompletionDate": "2025-02-06"
+  },
+  {
+    "id": "prog-0022-study-5",
+    "programId": "prog-0022",
+    "name": "Study 5",
+    "enrollmentTarget": 437,
+    "enrollmentActual": 419,
+    "status": "Planned",
+    "startDate": "2021-02-19",
+    "estimatedCompletionDate": "2025-11-19"
+  },
+  {
+    "id": "prog-0023-study-1",
+    "programId": "prog-0023",
+    "name": "Study 1",
+    "enrollmentTarget": 149,
+    "enrollmentActual": 51,
+    "status": "On Hold",
+    "startDate": "2023-02-21",
+    "estimatedCompletionDate": "2026-11-15"
+  },
+  {
+    "id": "prog-0023-study-2",
+    "programId": "prog-0023",
+    "name": "Study 2",
+    "enrollmentTarget": 322,
+    "enrollmentActual": 299,
+    "status": "Active",
+    "startDate": "2021-01-07",
+    "estimatedCompletionDate": "2027-02-27"
+  },
+  {
+    "id": "prog-0023-study-3",
+    "programId": "prog-0023",
+    "name": "Study 3",
+    "enrollmentTarget": 118,
+    "enrollmentActual": 21,
+    "status": "Active",
+    "startDate": "2021-12-03",
+    "estimatedCompletionDate": "2026-11-29"
+  },
+  {
+    "id": "prog-0023-study-4",
+    "programId": "prog-0023",
+    "name": "Study 4",
+    "enrollmentTarget": 361,
+    "enrollmentActual": 173,
+    "status": "Enrolling",
+    "startDate": "2023-11-30",
+    "estimatedCompletionDate": "2025-03-21"
+  },
+  {
+    "id": "prog-0024-study-1",
+    "programId": "prog-0024",
+    "name": "Study 1",
+    "enrollmentTarget": 184,
+    "enrollmentActual": 84,
+    "status": "On Hold",
+    "startDate": "2021-10-23",
+    "estimatedCompletionDate": "2027-01-05"
+  },
+  {
+    "id": "prog-0024-study-2",
+    "programId": "prog-0024",
+    "name": "Study 2",
+    "enrollmentTarget": 352,
+    "enrollmentActual": 231,
+    "status": "On Hold",
+    "startDate": "2021-05-10",
+    "estimatedCompletionDate": "2025-03-18"
+  },
+  {
+    "id": "prog-0025-study-1",
+    "programId": "prog-0025",
+    "name": "Study 1",
+    "enrollmentTarget": 124,
+    "enrollmentActual": 119,
+    "status": "Planned",
+    "startDate": "2022-09-03",
+    "estimatedCompletionDate": "2027-03-20"
+  },
+  {
+    "id": "prog-0025-study-2",
+    "programId": "prog-0025",
+    "name": "Study 2",
+    "enrollmentTarget": 358,
+    "enrollmentActual": 299,
+    "status": "Completed",
+    "startDate": "2021-11-08",
+    "estimatedCompletionDate": "2025-05-26"
+  },
+  {
+    "id": "prog-0025-study-3",
+    "programId": "prog-0025",
+    "name": "Study 3",
+    "enrollmentTarget": 163,
+    "enrollmentActual": 184,
+    "status": "Planned",
+    "startDate": "2021-10-26",
+    "estimatedCompletionDate": "2026-07-29"
+  },
+  {
+    "id": "prog-0026-study-1",
+    "programId": "prog-0026",
+    "name": "Study 1",
+    "enrollmentTarget": 174,
+    "enrollmentActual": 143,
+    "status": "Planned",
+    "startDate": "2023-08-23",
+    "estimatedCompletionDate": "2027-04-19"
+  },
+  {
+    "id": "prog-0026-study-2",
+    "programId": "prog-0026",
+    "name": "Study 2",
+    "enrollmentTarget": 398,
+    "enrollmentActual": 29,
+    "status": "Enrolling",
+    "startDate": "2021-04-20",
+    "estimatedCompletionDate": "2027-05-30"
+  },
+  {
+    "id": "prog-0026-study-3",
+    "programId": "prog-0026",
+    "name": "Study 3",
+    "enrollmentTarget": 415,
+    "enrollmentActual": 236,
+    "status": "Enrolling",
+    "startDate": "2022-11-29",
+    "estimatedCompletionDate": "2025-07-13"
+  },
+  {
+    "id": "prog-0027-study-1",
+    "programId": "prog-0027",
+    "name": "Study 1",
+    "enrollmentTarget": 220,
+    "enrollmentActual": 249,
+    "status": "Enrolling",
+    "startDate": "2023-12-30",
+    "estimatedCompletionDate": "2027-10-22"
+  },
+  {
+    "id": "prog-0027-study-2",
+    "programId": "prog-0027",
+    "name": "Study 2",
+    "enrollmentTarget": 331,
+    "enrollmentActual": 114,
+    "status": "On Hold",
+    "startDate": "2023-02-15",
+    "estimatedCompletionDate": "2026-10-16"
+  },
+  {
+    "id": "prog-0027-study-3",
+    "programId": "prog-0027",
+    "name": "Study 3",
+    "enrollmentTarget": 104,
+    "enrollmentActual": 36,
+    "status": "Planned",
+    "startDate": "2021-10-12",
+    "estimatedCompletionDate": "2025-06-08"
+  },
+  {
+    "id": "prog-0028-study-1",
+    "programId": "prog-0028",
+    "name": "Study 1",
+    "enrollmentTarget": 298,
+    "enrollmentActual": 245,
+    "status": "Active",
+    "startDate": "2021-02-22",
+    "estimatedCompletionDate": "2027-09-24"
+  },
+  {
+    "id": "prog-0028-study-2",
+    "programId": "prog-0028",
+    "name": "Study 2",
+    "enrollmentTarget": 326,
+    "enrollmentActual": 284,
+    "status": "Active",
+    "startDate": "2021-12-02",
+    "estimatedCompletionDate": "2025-05-11"
+  },
+  {
+    "id": "prog-0028-study-3",
+    "programId": "prog-0028",
+    "name": "Study 3",
+    "enrollmentTarget": 173,
+    "enrollmentActual": 80,
+    "status": "Completed",
+    "startDate": "2022-03-09",
+    "estimatedCompletionDate": "2027-04-17"
+  },
+  {
+    "id": "prog-0028-study-4",
+    "programId": "prog-0028",
+    "name": "Study 4",
+    "enrollmentTarget": 470,
+    "enrollmentActual": 258,
+    "status": "Active",
+    "startDate": "2022-12-02",
+    "estimatedCompletionDate": "2026-09-01"
+  },
+  {
+    "id": "prog-0028-study-5",
+    "programId": "prog-0028",
+    "name": "Study 5",
+    "enrollmentTarget": 499,
+    "enrollmentActual": 165,
+    "status": "Enrolling",
+    "startDate": "2022-07-29",
+    "estimatedCompletionDate": "2026-06-04"
+  },
+  {
+    "id": "prog-0029-study-1",
+    "programId": "prog-0029",
+    "name": "Study 1",
+    "enrollmentTarget": 171,
+    "enrollmentActual": 220,
+    "status": "Planned",
+    "startDate": "2023-08-14",
+    "estimatedCompletionDate": "2025-03-03"
+  },
+  {
+    "id": "prog-0029-study-2",
+    "programId": "prog-0029",
+    "name": "Study 2",
+    "enrollmentTarget": 464,
+    "enrollmentActual": 53,
+    "status": "Completed",
+    "startDate": "2021-10-29",
+    "estimatedCompletionDate": "2027-06-19"
+  },
+  {
+    "id": "prog-0029-study-3",
+    "programId": "prog-0029",
+    "name": "Study 3",
+    "enrollmentTarget": 401,
+    "enrollmentActual": 38,
+    "status": "Completed",
+    "startDate": "2022-03-09",
+    "estimatedCompletionDate": "2026-12-03"
+  },
+  {
+    "id": "prog-0029-study-4",
+    "programId": "prog-0029",
+    "name": "Study 4",
+    "enrollmentTarget": 97,
+    "enrollmentActual": 92,
+    "status": "On Hold",
+    "startDate": "2022-06-01",
+    "estimatedCompletionDate": "2025-09-05"
+  },
+  {
+    "id": "prog-0029-study-5",
+    "programId": "prog-0029",
+    "name": "Study 5",
+    "enrollmentTarget": 469,
+    "enrollmentActual": 167,
+    "status": "Completed",
+    "startDate": "2022-06-04",
+    "estimatedCompletionDate": "2026-05-24"
+  },
+  {
+    "id": "prog-0030-study-1",
+    "programId": "prog-0030",
+    "name": "Study 1",
+    "enrollmentTarget": 380,
+    "enrollmentActual": 252,
+    "status": "On Hold",
+    "startDate": "2021-11-27",
+    "estimatedCompletionDate": "2025-12-02"
+  },
+  {
+    "id": "prog-0030-study-2",
+    "programId": "prog-0030",
+    "name": "Study 2",
+    "enrollmentTarget": 76,
+    "enrollmentActual": 66,
+    "status": "On Hold",
+    "startDate": "2022-03-07",
+    "estimatedCompletionDate": "2025-01-27"
+  },
+  {
+    "id": "prog-0031-study-1",
+    "programId": "prog-0031",
+    "name": "Study 1",
+    "enrollmentTarget": 255,
+    "enrollmentActual": 231,
+    "status": "On Hold",
+    "startDate": "2021-05-12",
+    "estimatedCompletionDate": "2025-03-13"
+  },
+  {
+    "id": "prog-0031-study-2",
+    "programId": "prog-0031",
+    "name": "Study 2",
+    "enrollmentTarget": 463,
+    "enrollmentActual": 490,
+    "status": "Planned",
+    "startDate": "2023-04-01",
+    "estimatedCompletionDate": "2027-12-04"
+  },
+  {
+    "id": "prog-0032-study-1",
+    "programId": "prog-0032",
+    "name": "Study 1",
+    "enrollmentTarget": 116,
+    "enrollmentActual": 7,
+    "status": "Enrolling",
+    "startDate": "2022-10-29",
+    "estimatedCompletionDate": "2026-03-17"
+  },
+  {
+    "id": "prog-0032-study-2",
+    "programId": "prog-0032",
+    "name": "Study 2",
+    "enrollmentTarget": 243,
+    "enrollmentActual": 287,
+    "status": "Enrolling",
+    "startDate": "2022-05-07",
+    "estimatedCompletionDate": "2025-02-21"
+  },
+  {
+    "id": "prog-0033-study-1",
+    "programId": "prog-0033",
+    "name": "Study 1",
+    "enrollmentTarget": 319,
+    "enrollmentActual": 280,
+    "status": "On Hold",
+    "startDate": "2021-11-13",
+    "estimatedCompletionDate": "2026-06-18"
+  },
+  {
+    "id": "prog-0033-study-2",
+    "programId": "prog-0033",
+    "name": "Study 2",
+    "enrollmentTarget": 406,
+    "enrollmentActual": 232,
+    "status": "Completed",
+    "startDate": "2023-09-17",
+    "estimatedCompletionDate": "2027-10-23"
+  },
+  {
+    "id": "prog-0033-study-3",
+    "programId": "prog-0033",
+    "name": "Study 3",
+    "enrollmentTarget": 149,
+    "enrollmentActual": 69,
+    "status": "Enrolling",
+    "startDate": "2023-08-07",
+    "estimatedCompletionDate": "2027-05-21"
+  },
+  {
+    "id": "prog-0034-study-1",
+    "programId": "prog-0034",
+    "name": "Study 1",
+    "enrollmentTarget": 338,
+    "enrollmentActual": 200,
+    "status": "Active",
+    "startDate": "2022-11-16",
+    "estimatedCompletionDate": "2025-10-10"
+  },
+  {
+    "id": "prog-0034-study-2",
+    "programId": "prog-0034",
+    "name": "Study 2",
+    "enrollmentTarget": 221,
+    "enrollmentActual": 237,
+    "status": "Completed",
+    "startDate": "2023-11-27",
+    "estimatedCompletionDate": "2026-03-06"
+  },
+  {
+    "id": "prog-0034-study-3",
+    "programId": "prog-0034",
+    "name": "Study 3",
+    "enrollmentTarget": 373,
+    "enrollmentActual": 372,
+    "status": "Active",
+    "startDate": "2023-05-23",
+    "estimatedCompletionDate": "2027-11-16"
+  },
+  {
+    "id": "prog-0034-study-4",
+    "programId": "prog-0034",
+    "name": "Study 4",
+    "enrollmentTarget": 329,
+    "enrollmentActual": 316,
+    "status": "Completed",
+    "startDate": "2022-03-07",
+    "estimatedCompletionDate": "2027-08-17"
+  },
+  {
+    "id": "prog-0035-study-1",
+    "programId": "prog-0035",
+    "name": "Study 1",
+    "enrollmentTarget": 145,
+    "enrollmentActual": 43,
+    "status": "Planned",
+    "startDate": "2023-12-14",
+    "estimatedCompletionDate": "2027-04-09"
+  },
+  {
+    "id": "prog-0035-study-2",
+    "programId": "prog-0035",
+    "name": "Study 2",
+    "enrollmentTarget": 317,
+    "enrollmentActual": 20,
+    "status": "Enrolling",
+    "startDate": "2023-07-26",
+    "estimatedCompletionDate": "2026-05-30"
+  },
+  {
+    "id": "prog-0035-study-3",
+    "programId": "prog-0035",
+    "name": "Study 3",
+    "enrollmentTarget": 53,
+    "enrollmentActual": 42,
+    "status": "Planned",
+    "startDate": "2023-08-13",
+    "estimatedCompletionDate": "2025-01-03"
+  },
+  {
+    "id": "prog-0036-study-1",
+    "programId": "prog-0036",
+    "name": "Study 1",
+    "enrollmentTarget": 126,
+    "enrollmentActual": 81,
+    "status": "Completed",
+    "startDate": "2023-12-09",
+    "estimatedCompletionDate": "2026-07-15"
+  },
+  {
+    "id": "prog-0036-study-2",
+    "programId": "prog-0036",
+    "name": "Study 2",
+    "enrollmentTarget": 238,
+    "enrollmentActual": 236,
+    "status": "Enrolling",
+    "startDate": "2022-10-27",
+    "estimatedCompletionDate": "2025-01-04"
+  },
+  {
+    "id": "prog-0036-study-3",
+    "programId": "prog-0036",
+    "name": "Study 3",
+    "enrollmentTarget": 245,
+    "enrollmentActual": 26,
+    "status": "On Hold",
+    "startDate": "2023-11-15",
+    "estimatedCompletionDate": "2027-04-05"
+  },
+  {
+    "id": "prog-0036-study-4",
+    "programId": "prog-0036",
+    "name": "Study 4",
+    "enrollmentTarget": 123,
+    "enrollmentActual": 56,
+    "status": "On Hold",
+    "startDate": "2021-09-22",
+    "estimatedCompletionDate": "2027-11-04"
+  },
+  {
+    "id": "prog-0037-study-1",
+    "programId": "prog-0037",
+    "name": "Study 1",
+    "enrollmentTarget": 436,
+    "enrollmentActual": 381,
+    "status": "Planned",
+    "startDate": "2021-09-12",
+    "estimatedCompletionDate": "2026-10-20"
+  },
+  {
+    "id": "prog-0037-study-2",
+    "programId": "prog-0037",
+    "name": "Study 2",
+    "enrollmentTarget": 156,
+    "enrollmentActual": 120,
+    "status": "Completed",
+    "startDate": "2022-01-31",
+    "estimatedCompletionDate": "2026-06-11"
+  },
+  {
+    "id": "prog-0037-study-3",
+    "programId": "prog-0037",
+    "name": "Study 3",
+    "enrollmentTarget": 455,
+    "enrollmentActual": 361,
+    "status": "Planned",
+    "startDate": "2022-01-03",
+    "estimatedCompletionDate": "2027-10-05"
+  },
+  {
+    "id": "prog-0037-study-4",
+    "programId": "prog-0037",
+    "name": "Study 4",
+    "enrollmentTarget": 476,
+    "enrollmentActual": 68,
+    "status": "Enrolling",
+    "startDate": "2023-06-20",
+    "estimatedCompletionDate": "2025-12-21"
+  },
+  {
+    "id": "prog-0038-study-1",
+    "programId": "prog-0038",
+    "name": "Study 1",
+    "enrollmentTarget": 139,
+    "enrollmentActual": 11,
+    "status": "Active",
+    "startDate": "2023-02-12",
+    "estimatedCompletionDate": "2027-04-21"
+  },
+  {
+    "id": "prog-0038-study-2",
+    "programId": "prog-0038",
+    "name": "Study 2",
+    "enrollmentTarget": 435,
+    "enrollmentActual": 261,
+    "status": "Enrolling",
+    "startDate": "2023-09-20",
+    "estimatedCompletionDate": "2027-04-07"
+  },
+  {
+    "id": "prog-0039-study-1",
+    "programId": "prog-0039",
+    "name": "Study 1",
+    "enrollmentTarget": 60,
+    "enrollmentActual": 6,
+    "status": "Active",
+    "startDate": "2023-08-14",
+    "estimatedCompletionDate": "2025-12-29"
+  },
+  {
+    "id": "prog-0039-study-2",
+    "programId": "prog-0039",
+    "name": "Study 2",
+    "enrollmentTarget": 293,
+    "enrollmentActual": 72,
+    "status": "Planned",
+    "startDate": "2022-09-19",
+    "estimatedCompletionDate": "2026-04-26"
+  },
+  {
+    "id": "prog-0039-study-3",
+    "programId": "prog-0039",
+    "name": "Study 3",
+    "enrollmentTarget": 421,
+    "enrollmentActual": 202,
+    "status": "Completed",
+    "startDate": "2022-07-08",
+    "estimatedCompletionDate": "2025-03-25"
+  },
+  {
+    "id": "prog-0039-study-4",
+    "programId": "prog-0039",
+    "name": "Study 4",
+    "enrollmentTarget": 404,
+    "enrollmentActual": 268,
+    "status": "On Hold",
+    "startDate": "2023-12-20",
+    "estimatedCompletionDate": "2025-12-15"
+  },
+  {
+    "id": "prog-0039-study-5",
+    "programId": "prog-0039",
+    "name": "Study 5",
+    "enrollmentTarget": 475,
+    "enrollmentActual": 514,
+    "status": "Planned",
+    "startDate": "2021-11-28",
+    "estimatedCompletionDate": "2025-08-23"
+  },
+  {
+    "id": "prog-0040-study-1",
+    "programId": "prog-0040",
+    "name": "Study 1",
+    "enrollmentTarget": 98,
+    "enrollmentActual": 51,
+    "status": "Active",
+    "startDate": "2022-07-14",
+    "estimatedCompletionDate": "2026-11-04"
+  },
+  {
+    "id": "prog-0040-study-2",
+    "programId": "prog-0040",
+    "name": "Study 2",
+    "enrollmentTarget": 277,
+    "enrollmentActual": 287,
+    "status": "On Hold",
+    "startDate": "2022-09-27",
+    "estimatedCompletionDate": "2026-06-09"
+  },
+  {
+    "id": "prog-0040-study-3",
+    "programId": "prog-0040",
+    "name": "Study 3",
+    "enrollmentTarget": 169,
+    "enrollmentActual": 196,
+    "status": "Planned",
+    "startDate": "2021-10-24",
+    "estimatedCompletionDate": "2025-06-23"
+  },
+  {
+    "id": "prog-0040-study-4",
+    "programId": "prog-0040",
+    "name": "Study 4",
+    "enrollmentTarget": 295,
+    "enrollmentActual": 81,
+    "status": "On Hold",
+    "startDate": "2022-05-01",
+    "estimatedCompletionDate": "2025-09-18"
+  },
+  {
+    "id": "prog-0041-study-1",
+    "programId": "prog-0041",
+    "name": "Study 1",
+    "enrollmentTarget": 62,
+    "enrollmentActual": 52,
+    "status": "On Hold",
+    "startDate": "2021-11-18",
+    "estimatedCompletionDate": "2027-05-29"
+  },
+  {
+    "id": "prog-0041-study-2",
+    "programId": "prog-0041",
+    "name": "Study 2",
+    "enrollmentTarget": 392,
+    "enrollmentActual": 168,
+    "status": "Completed",
+    "startDate": "2023-09-04",
+    "estimatedCompletionDate": "2027-05-31"
+  },
+  {
+    "id": "prog-0042-study-1",
+    "programId": "prog-0042",
+    "name": "Study 1",
+    "enrollmentTarget": 466,
+    "enrollmentActual": 80,
+    "status": "Planned",
+    "startDate": "2022-04-08",
+    "estimatedCompletionDate": "2026-12-05"
+  },
+  {
+    "id": "prog-0042-study-2",
+    "programId": "prog-0042",
+    "name": "Study 2",
+    "enrollmentTarget": 298,
+    "enrollmentActual": 67,
+    "status": "On Hold",
+    "startDate": "2021-01-25",
+    "estimatedCompletionDate": "2025-09-03"
+  },
+  {
+    "id": "prog-0042-study-3",
+    "programId": "prog-0042",
+    "name": "Study 3",
+    "enrollmentTarget": 242,
+    "enrollmentActual": 13,
+    "status": "Planned",
+    "startDate": "2021-11-12",
+    "estimatedCompletionDate": "2025-09-09"
+  },
+  {
+    "id": "prog-0042-study-4",
+    "programId": "prog-0042",
+    "name": "Study 4",
+    "enrollmentTarget": 147,
+    "enrollmentActual": 195,
+    "status": "Active",
+    "startDate": "2023-10-10",
+    "estimatedCompletionDate": "2026-10-22"
+  },
+  {
+    "id": "prog-0043-study-1",
+    "programId": "prog-0043",
+    "name": "Study 1",
+    "enrollmentTarget": 143,
+    "enrollmentActual": 87,
+    "status": "Active",
+    "startDate": "2023-11-22",
+    "estimatedCompletionDate": "2026-06-03"
+  },
+  {
+    "id": "prog-0043-study-2",
+    "programId": "prog-0043",
+    "name": "Study 2",
+    "enrollmentTarget": 410,
+    "enrollmentActual": 27,
+    "status": "Active",
+    "startDate": "2021-10-08",
+    "estimatedCompletionDate": "2025-11-28"
+  },
+  {
+    "id": "prog-0044-study-1",
+    "programId": "prog-0044",
+    "name": "Study 1",
+    "enrollmentTarget": 473,
+    "enrollmentActual": 227,
+    "status": "On Hold",
+    "startDate": "2022-11-07",
+    "estimatedCompletionDate": "2026-08-13"
+  },
+  {
+    "id": "prog-0044-study-2",
+    "programId": "prog-0044",
+    "name": "Study 2",
+    "enrollmentTarget": 460,
+    "enrollmentActual": 510,
+    "status": "On Hold",
+    "startDate": "2021-04-06",
+    "estimatedCompletionDate": "2026-11-04"
+  },
+  {
+    "id": "prog-0045-study-1",
+    "programId": "prog-0045",
+    "name": "Study 1",
+    "enrollmentTarget": 305,
+    "enrollmentActual": 24,
+    "status": "On Hold",
+    "startDate": "2022-11-20",
+    "estimatedCompletionDate": "2027-08-28"
+  },
+  {
+    "id": "prog-0045-study-2",
+    "programId": "prog-0045",
+    "name": "Study 2",
+    "enrollmentTarget": 332,
+    "enrollmentActual": 354,
+    "status": "On Hold",
+    "startDate": "2023-11-26",
+    "estimatedCompletionDate": "2027-04-15"
+  },
+  {
+    "id": "prog-0045-study-3",
+    "programId": "prog-0045",
+    "name": "Study 3",
+    "enrollmentTarget": 407,
+    "enrollmentActual": 106,
+    "status": "On Hold",
+    "startDate": "2023-01-24",
+    "estimatedCompletionDate": "2027-05-24"
+  },
+  {
+    "id": "prog-0045-study-4",
+    "programId": "prog-0045",
+    "name": "Study 4",
+    "enrollmentTarget": 93,
+    "enrollmentActual": 118,
+    "status": "Active",
+    "startDate": "2023-05-30",
+    "estimatedCompletionDate": "2025-05-24"
+  },
+  {
+    "id": "prog-0046-study-1",
+    "programId": "prog-0046",
+    "name": "Study 1",
+    "enrollmentTarget": 401,
+    "enrollmentActual": 390,
+    "status": "Active",
+    "startDate": "2022-05-26",
+    "estimatedCompletionDate": "2026-12-02"
+  },
+  {
+    "id": "prog-0046-study-2",
+    "programId": "prog-0046",
+    "name": "Study 2",
+    "enrollmentTarget": 172,
+    "enrollmentActual": 3,
+    "status": "Active",
+    "startDate": "2021-03-08",
+    "estimatedCompletionDate": "2027-06-29"
+  },
+  {
+    "id": "prog-0046-study-3",
+    "programId": "prog-0046",
+    "name": "Study 3",
+    "enrollmentTarget": 67,
+    "enrollmentActual": 107,
+    "status": "Planned",
+    "startDate": "2022-12-11",
+    "estimatedCompletionDate": "2027-10-30"
+  },
+  {
+    "id": "prog-0047-study-1",
+    "programId": "prog-0047",
+    "name": "Study 1",
+    "enrollmentTarget": 235,
+    "enrollmentActual": 58,
+    "status": "Active",
+    "startDate": "2023-12-16",
+    "estimatedCompletionDate": "2027-10-10"
+  },
+  {
+    "id": "prog-0047-study-2",
+    "programId": "prog-0047",
+    "name": "Study 2",
+    "enrollmentTarget": 341,
+    "enrollmentActual": 151,
+    "status": "Completed",
+    "startDate": "2023-08-03",
+    "estimatedCompletionDate": "2027-05-19"
+  },
+  {
+    "id": "prog-0048-study-1",
+    "programId": "prog-0048",
+    "name": "Study 1",
+    "enrollmentTarget": 57,
+    "enrollmentActual": 34,
+    "status": "Planned",
+    "startDate": "2021-07-13",
+    "estimatedCompletionDate": "2026-06-13"
+  },
+  {
+    "id": "prog-0048-study-2",
+    "programId": "prog-0048",
+    "name": "Study 2",
+    "enrollmentTarget": 499,
+    "enrollmentActual": 406,
+    "status": "Enrolling",
+    "startDate": "2023-07-09",
+    "estimatedCompletionDate": "2026-09-07"
+  },
+  {
+    "id": "prog-0048-study-3",
+    "programId": "prog-0048",
+    "name": "Study 3",
+    "enrollmentTarget": 295,
+    "enrollmentActual": 92,
+    "status": "Active",
+    "startDate": "2021-05-06",
+    "estimatedCompletionDate": "2025-06-14"
+  },
+  {
+    "id": "prog-0048-study-4",
+    "programId": "prog-0048",
+    "name": "Study 4",
+    "enrollmentTarget": 56,
+    "enrollmentActual": 88,
+    "status": "Planned",
+    "startDate": "2023-08-01",
+    "estimatedCompletionDate": "2027-11-17"
+  },
+  {
+    "id": "prog-0049-study-1",
+    "programId": "prog-0049",
+    "name": "Study 1",
+    "enrollmentTarget": 181,
+    "enrollmentActual": 211,
+    "status": "Planned",
+    "startDate": "2023-04-30",
+    "estimatedCompletionDate": "2027-09-11"
+  },
+  {
+    "id": "prog-0049-study-2",
+    "programId": "prog-0049",
+    "name": "Study 2",
+    "enrollmentTarget": 255,
+    "enrollmentActual": 126,
+    "status": "On Hold",
+    "startDate": "2022-10-13",
+    "estimatedCompletionDate": "2025-05-29"
+  },
+  {
+    "id": "prog-0049-study-3",
+    "programId": "prog-0049",
+    "name": "Study 3",
+    "enrollmentTarget": 72,
+    "enrollmentActual": 107,
+    "status": "Planned",
+    "startDate": "2021-03-04",
+    "estimatedCompletionDate": "2025-05-07"
+  },
+  {
+    "id": "prog-0049-study-4",
+    "programId": "prog-0049",
+    "name": "Study 4",
+    "enrollmentTarget": 254,
+    "enrollmentActual": 204,
+    "status": "Active",
+    "startDate": "2022-11-28",
+    "estimatedCompletionDate": "2027-07-09"
+  },
+  {
+    "id": "prog-0050-study-1",
+    "programId": "prog-0050",
+    "name": "Study 1",
+    "enrollmentTarget": 345,
+    "enrollmentActual": 383,
+    "status": "Enrolling",
+    "startDate": "2021-08-30",
+    "estimatedCompletionDate": "2026-11-04"
+  },
+  {
+    "id": "prog-0050-study-2",
+    "programId": "prog-0050",
+    "name": "Study 2",
+    "enrollmentTarget": 223,
+    "enrollmentActual": 159,
+    "status": "On Hold",
+    "startDate": "2022-09-12",
+    "estimatedCompletionDate": "2026-10-22"
+  },
+  {
+    "id": "prog-0050-study-3",
+    "programId": "prog-0050",
+    "name": "Study 3",
+    "enrollmentTarget": 486,
+    "enrollmentActual": 472,
+    "status": "Active",
+    "startDate": "2021-01-04",
+    "estimatedCompletionDate": "2025-06-21"
+  },
+  {
+    "id": "prog-0050-study-4",
+    "programId": "prog-0050",
+    "name": "Study 4",
+    "enrollmentTarget": 494,
+    "enrollmentActual": 281,
+    "status": "Completed",
+    "startDate": "2022-10-23",
+    "estimatedCompletionDate": "2027-04-10"
+  },
+  {
+    "id": "prog-0050-study-5",
+    "programId": "prog-0050",
+    "name": "Study 5",
+    "enrollmentTarget": 496,
+    "enrollmentActual": 507,
+    "status": "Planned",
+    "startDate": "2021-10-17",
+    "estimatedCompletionDate": "2026-05-12"
+  },
+  {
+    "id": "prog-0051-study-1",
+    "programId": "prog-0051",
+    "name": "Study 1",
+    "enrollmentTarget": 227,
+    "enrollmentActual": 33,
+    "status": "Planned",
+    "startDate": "2022-03-08",
+    "estimatedCompletionDate": "2027-06-20"
+  },
+  {
+    "id": "prog-0051-study-2",
+    "programId": "prog-0051",
+    "name": "Study 2",
+    "enrollmentTarget": 151,
+    "enrollmentActual": 83,
+    "status": "Planned",
+    "startDate": "2022-10-08",
+    "estimatedCompletionDate": "2026-05-02"
+  },
+  {
+    "id": "prog-0051-study-3",
+    "programId": "prog-0051",
+    "name": "Study 3",
+    "enrollmentTarget": 317,
+    "enrollmentActual": 138,
+    "status": "Completed",
+    "startDate": "2021-06-02",
+    "estimatedCompletionDate": "2026-06-21"
+  },
+  {
+    "id": "prog-0051-study-4",
+    "programId": "prog-0051",
+    "name": "Study 4",
+    "enrollmentTarget": 337,
+    "enrollmentActual": 27,
+    "status": "Enrolling",
+    "startDate": "2022-05-22",
+    "estimatedCompletionDate": "2026-08-12"
+  },
+  {
+    "id": "prog-0052-study-1",
+    "programId": "prog-0052",
+    "name": "Study 1",
+    "enrollmentTarget": 395,
+    "enrollmentActual": 116,
+    "status": "Planned",
+    "startDate": "2023-10-27",
+    "estimatedCompletionDate": "2025-02-17"
+  },
+  {
+    "id": "prog-0052-study-2",
+    "programId": "prog-0052",
+    "name": "Study 2",
+    "enrollmentTarget": 192,
+    "enrollmentActual": 45,
+    "status": "Enrolling",
+    "startDate": "2023-07-26",
+    "estimatedCompletionDate": "2025-07-09"
+  },
+  {
+    "id": "prog-0053-study-1",
+    "programId": "prog-0053",
+    "name": "Study 1",
+    "enrollmentTarget": 218,
+    "enrollmentActual": 213,
+    "status": "Planned",
+    "startDate": "2021-01-23",
+    "estimatedCompletionDate": "2025-11-10"
+  },
+  {
+    "id": "prog-0053-study-2",
+    "programId": "prog-0053",
+    "name": "Study 2",
+    "enrollmentTarget": 392,
+    "enrollmentActual": 261,
+    "status": "Active",
+    "startDate": "2022-01-18",
+    "estimatedCompletionDate": "2027-08-14"
+  },
+  {
+    "id": "prog-0053-study-3",
+    "programId": "prog-0053",
+    "name": "Study 3",
+    "enrollmentTarget": 77,
+    "enrollmentActual": 99,
+    "status": "Active",
+    "startDate": "2022-05-05",
+    "estimatedCompletionDate": "2026-09-03"
+  },
+  {
+    "id": "prog-0053-study-4",
+    "programId": "prog-0053",
+    "name": "Study 4",
+    "enrollmentTarget": 181,
+    "enrollmentActual": 51,
+    "status": "Active",
+    "startDate": "2022-04-01",
+    "estimatedCompletionDate": "2027-08-12"
+  },
+  {
+    "id": "prog-0054-study-1",
+    "programId": "prog-0054",
+    "name": "Study 1",
+    "enrollmentTarget": 425,
+    "enrollmentActual": 467,
+    "status": "Completed",
+    "startDate": "2022-11-18",
+    "estimatedCompletionDate": "2025-09-06"
+  },
+  {
+    "id": "prog-0054-study-2",
+    "programId": "prog-0054",
+    "name": "Study 2",
+    "enrollmentTarget": 439,
+    "enrollmentActual": 435,
+    "status": "Enrolling",
+    "startDate": "2022-11-14",
+    "estimatedCompletionDate": "2026-08-04"
+  },
+  {
+    "id": "prog-0055-study-1",
+    "programId": "prog-0055",
+    "name": "Study 1",
+    "enrollmentTarget": 164,
+    "enrollmentActual": 58,
+    "status": "Planned",
+    "startDate": "2022-03-28",
+    "estimatedCompletionDate": "2026-07-24"
+  },
+  {
+    "id": "prog-0055-study-2",
+    "programId": "prog-0055",
+    "name": "Study 2",
+    "enrollmentTarget": 156,
+    "enrollmentActual": 168,
+    "status": "Enrolling",
+    "startDate": "2023-12-02",
+    "estimatedCompletionDate": "2027-03-16"
+  },
+  {
+    "id": "prog-0055-study-3",
+    "programId": "prog-0055",
+    "name": "Study 3",
+    "enrollmentTarget": 283,
+    "enrollmentActual": 123,
+    "status": "Active",
+    "startDate": "2022-02-16",
+    "estimatedCompletionDate": "2026-11-09"
+  },
+  {
+    "id": "prog-0055-study-4",
+    "programId": "prog-0055",
+    "name": "Study 4",
+    "enrollmentTarget": 436,
+    "enrollmentActual": 35,
+    "status": "On Hold",
+    "startDate": "2021-05-04",
+    "estimatedCompletionDate": "2025-07-25"
+  },
+  {
+    "id": "prog-0055-study-5",
+    "programId": "prog-0055",
+    "name": "Study 5",
+    "enrollmentTarget": 352,
+    "enrollmentActual": 152,
+    "status": "Completed",
+    "startDate": "2022-11-09",
+    "estimatedCompletionDate": "2026-08-27"
+  },
+  {
+    "id": "prog-0056-study-1",
+    "programId": "prog-0056",
+    "name": "Study 1",
+    "enrollmentTarget": 119,
+    "enrollmentActual": 105,
+    "status": "Enrolling",
+    "startDate": "2022-08-27",
+    "estimatedCompletionDate": "2027-03-13"
+  },
+  {
+    "id": "prog-0056-study-2",
+    "programId": "prog-0056",
+    "name": "Study 2",
+    "enrollmentTarget": 493,
+    "enrollmentActual": 494,
+    "status": "Active",
+    "startDate": "2021-02-25",
+    "estimatedCompletionDate": "2026-10-25"
+  },
+  {
+    "id": "prog-0056-study-3",
+    "programId": "prog-0056",
+    "name": "Study 3",
+    "enrollmentTarget": 482,
+    "enrollmentActual": 415,
+    "status": "Planned",
+    "startDate": "2021-01-31",
+    "estimatedCompletionDate": "2027-04-07"
+  },
+  {
+    "id": "prog-0056-study-4",
+    "programId": "prog-0056",
+    "name": "Study 4",
+    "enrollmentTarget": 164,
+    "enrollmentActual": 201,
+    "status": "Enrolling",
+    "startDate": "2021-08-26",
+    "estimatedCompletionDate": "2025-07-03"
+  },
+  {
+    "id": "prog-0056-study-5",
+    "programId": "prog-0056",
+    "name": "Study 5",
+    "enrollmentTarget": 75,
+    "enrollmentActual": 61,
+    "status": "Active",
+    "startDate": "2022-08-13",
+    "estimatedCompletionDate": "2026-09-06"
+  },
+  {
+    "id": "prog-0057-study-1",
+    "programId": "prog-0057",
+    "name": "Study 1",
+    "enrollmentTarget": 500,
+    "enrollmentActual": 535,
+    "status": "Enrolling",
+    "startDate": "2023-06-17",
+    "estimatedCompletionDate": "2027-06-16"
+  },
+  {
+    "id": "prog-0057-study-2",
+    "programId": "prog-0057",
+    "name": "Study 2",
+    "enrollmentTarget": 175,
+    "enrollmentActual": 124,
+    "status": "Enrolling",
+    "startDate": "2022-10-04",
+    "estimatedCompletionDate": "2026-04-04"
+  },
+  {
+    "id": "prog-0057-study-3",
+    "programId": "prog-0057",
+    "name": "Study 3",
+    "enrollmentTarget": 119,
+    "enrollmentActual": 14,
+    "status": "On Hold",
+    "startDate": "2022-04-01",
+    "estimatedCompletionDate": "2027-04-02"
+  },
+  {
+    "id": "prog-0057-study-4",
+    "programId": "prog-0057",
+    "name": "Study 4",
+    "enrollmentTarget": 401,
+    "enrollmentActual": 280,
+    "status": "Active",
+    "startDate": "2023-04-06",
+    "estimatedCompletionDate": "2025-12-12"
+  },
+  {
+    "id": "prog-0058-study-1",
+    "programId": "prog-0058",
+    "name": "Study 1",
+    "enrollmentTarget": 337,
+    "enrollmentActual": 175,
+    "status": "Planned",
+    "startDate": "2022-02-05",
+    "estimatedCompletionDate": "2027-10-22"
+  },
+  {
+    "id": "prog-0058-study-2",
+    "programId": "prog-0058",
+    "name": "Study 2",
+    "enrollmentTarget": 391,
+    "enrollmentActual": 149,
+    "status": "Enrolling",
+    "startDate": "2022-02-24",
+    "estimatedCompletionDate": "2025-08-03"
+  },
+  {
+    "id": "prog-0058-study-3",
+    "programId": "prog-0058",
+    "name": "Study 3",
+    "enrollmentTarget": 433,
+    "enrollmentActual": 445,
+    "status": "On Hold",
+    "startDate": "2022-10-03",
+    "estimatedCompletionDate": "2027-12-24"
+  },
+  {
+    "id": "prog-0058-study-4",
+    "programId": "prog-0058",
+    "name": "Study 4",
+    "enrollmentTarget": 201,
+    "enrollmentActual": 45,
+    "status": "Active",
+    "startDate": "2022-03-01",
+    "estimatedCompletionDate": "2026-01-12"
+  },
+  {
+    "id": "prog-0059-study-1",
+    "programId": "prog-0059",
+    "name": "Study 1",
+    "enrollmentTarget": 266,
+    "enrollmentActual": 116,
+    "status": "Enrolling",
+    "startDate": "2021-10-08",
+    "estimatedCompletionDate": "2026-11-21"
+  },
+  {
+    "id": "prog-0059-study-2",
+    "programId": "prog-0059",
+    "name": "Study 2",
+    "enrollmentTarget": 52,
+    "enrollmentActual": 95,
+    "status": "Completed",
+    "startDate": "2022-08-22",
+    "estimatedCompletionDate": "2025-11-04"
+  },
+  {
+    "id": "prog-0059-study-3",
+    "programId": "prog-0059",
+    "name": "Study 3",
+    "enrollmentTarget": 348,
+    "enrollmentActual": 146,
+    "status": "On Hold",
+    "startDate": "2022-03-29",
+    "estimatedCompletionDate": "2025-12-07"
+  },
+  {
+    "id": "prog-0059-study-4",
+    "programId": "prog-0059",
+    "name": "Study 4",
+    "enrollmentTarget": 319,
+    "enrollmentActual": 25,
+    "status": "Enrolling",
+    "startDate": "2021-08-15",
+    "estimatedCompletionDate": "2025-05-07"
+  },
+  {
+    "id": "prog-0059-study-5",
+    "programId": "prog-0059",
+    "name": "Study 5",
+    "enrollmentTarget": 52,
+    "enrollmentActual": 21,
+    "status": "Completed",
+    "startDate": "2021-07-07",
+    "estimatedCompletionDate": "2026-06-19"
+  },
+  {
+    "id": "prog-0060-study-1",
+    "programId": "prog-0060",
+    "name": "Study 1",
+    "enrollmentTarget": 232,
+    "enrollmentActual": 272,
+    "status": "Active",
+    "startDate": "2022-08-17",
+    "estimatedCompletionDate": "2025-08-26"
+  },
+  {
+    "id": "prog-0060-study-2",
+    "programId": "prog-0060",
+    "name": "Study 2",
+    "enrollmentTarget": 90,
+    "enrollmentActual": 115,
+    "status": "Planned",
+    "startDate": "2022-07-21",
+    "estimatedCompletionDate": "2027-08-24"
+  },
+  {
+    "id": "prog-0060-study-3",
+    "programId": "prog-0060",
+    "name": "Study 3",
+    "enrollmentTarget": 242,
+    "enrollmentActual": 204,
+    "status": "Planned",
+    "startDate": "2022-08-04",
+    "estimatedCompletionDate": "2025-09-13"
+  },
+  {
+    "id": "prog-0061-study-1",
+    "programId": "prog-0061",
+    "name": "Study 1",
+    "enrollmentTarget": 164,
+    "enrollmentActual": 205,
+    "status": "Planned",
+    "startDate": "2021-06-18",
+    "estimatedCompletionDate": "2026-01-29"
+  },
+  {
+    "id": "prog-0061-study-2",
+    "programId": "prog-0061",
+    "name": "Study 2",
+    "enrollmentTarget": 227,
+    "enrollmentActual": 48,
+    "status": "On Hold",
+    "startDate": "2021-03-20",
+    "estimatedCompletionDate": "2025-10-29"
+  },
+  {
+    "id": "prog-0062-study-1",
+    "programId": "prog-0062",
+    "name": "Study 1",
+    "enrollmentTarget": 451,
+    "enrollmentActual": 92,
+    "status": "Planned",
+    "startDate": "2021-01-31",
+    "estimatedCompletionDate": "2027-08-02"
+  },
+  {
+    "id": "prog-0062-study-2",
+    "programId": "prog-0062",
+    "name": "Study 2",
+    "enrollmentTarget": 304,
+    "enrollmentActual": 296,
+    "status": "Planned",
+    "startDate": "2021-09-06",
+    "estimatedCompletionDate": "2026-12-04"
+  },
+  {
+    "id": "prog-0062-study-3",
+    "programId": "prog-0062",
+    "name": "Study 3",
+    "enrollmentTarget": 488,
+    "enrollmentActual": 274,
+    "status": "Planned",
+    "startDate": "2021-05-22",
+    "estimatedCompletionDate": "2027-10-26"
+  },
+  {
+    "id": "prog-0062-study-4",
+    "programId": "prog-0062",
+    "name": "Study 4",
+    "enrollmentTarget": 330,
+    "enrollmentActual": 200,
+    "status": "Planned",
+    "startDate": "2022-04-12",
+    "estimatedCompletionDate": "2026-01-23"
+  },
+  {
+    "id": "prog-0063-study-1",
+    "programId": "prog-0063",
+    "name": "Study 1",
+    "enrollmentTarget": 442,
+    "enrollmentActual": 383,
+    "status": "On Hold",
+    "startDate": "2021-09-03",
+    "estimatedCompletionDate": "2027-10-12"
+  },
+  {
+    "id": "prog-0063-study-2",
+    "programId": "prog-0063",
+    "name": "Study 2",
+    "enrollmentTarget": 82,
+    "enrollmentActual": 1,
+    "status": "Completed",
+    "startDate": "2022-11-19",
+    "estimatedCompletionDate": "2026-01-17"
+  },
+  {
+    "id": "prog-0063-study-3",
+    "programId": "prog-0063",
+    "name": "Study 3",
+    "enrollmentTarget": 237,
+    "enrollmentActual": 32,
+    "status": "Active",
+    "startDate": "2023-09-25",
+    "estimatedCompletionDate": "2027-06-25"
+  },
+  {
+    "id": "prog-0063-study-4",
+    "programId": "prog-0063",
+    "name": "Study 4",
+    "enrollmentTarget": 187,
+    "enrollmentActual": 175,
+    "status": "Planned",
+    "startDate": "2021-10-30",
+    "estimatedCompletionDate": "2025-05-14"
+  },
+  {
+    "id": "prog-0063-study-5",
+    "programId": "prog-0063",
+    "name": "Study 5",
+    "enrollmentTarget": 438,
+    "enrollmentActual": 118,
+    "status": "Planned",
+    "startDate": "2022-05-12",
+    "estimatedCompletionDate": "2026-11-19"
+  },
+  {
+    "id": "prog-0064-study-1",
+    "programId": "prog-0064",
+    "name": "Study 1",
+    "enrollmentTarget": 233,
+    "enrollmentActual": 223,
+    "status": "Planned",
+    "startDate": "2022-07-06",
+    "estimatedCompletionDate": "2026-03-02"
+  },
+  {
+    "id": "prog-0064-study-2",
+    "programId": "prog-0064",
+    "name": "Study 2",
+    "enrollmentTarget": 498,
+    "enrollmentActual": 13,
+    "status": "On Hold",
+    "startDate": "2023-10-24",
+    "estimatedCompletionDate": "2027-08-23"
+  },
+  {
+    "id": "prog-0064-study-3",
+    "programId": "prog-0064",
+    "name": "Study 3",
+    "enrollmentTarget": 72,
+    "enrollmentActual": 112,
+    "status": "Planned",
+    "startDate": "2023-01-25",
+    "estimatedCompletionDate": "2027-10-14"
+  },
+  {
+    "id": "prog-0064-study-4",
+    "programId": "prog-0064",
+    "name": "Study 4",
+    "enrollmentTarget": 323,
+    "enrollmentActual": 70,
+    "status": "On Hold",
+    "startDate": "2021-08-11",
+    "estimatedCompletionDate": "2027-05-14"
+  },
+  {
+    "id": "prog-0065-study-1",
+    "programId": "prog-0065",
+    "name": "Study 1",
+    "enrollmentTarget": 354,
+    "enrollmentActual": 18,
+    "status": "Enrolling",
+    "startDate": "2021-05-07",
+    "estimatedCompletionDate": "2025-06-12"
+  },
+  {
+    "id": "prog-0065-study-2",
+    "programId": "prog-0065",
+    "name": "Study 2",
+    "enrollmentTarget": 94,
+    "enrollmentActual": 36,
+    "status": "Active",
+    "startDate": "2022-01-01",
+    "estimatedCompletionDate": "2027-01-29"
+  },
+  {
+    "id": "prog-0065-study-3",
+    "programId": "prog-0065",
+    "name": "Study 3",
+    "enrollmentTarget": 337,
+    "enrollmentActual": 132,
+    "status": "Enrolling",
+    "startDate": "2023-06-15",
+    "estimatedCompletionDate": "2027-11-24"
+  },
+  {
+    "id": "prog-0066-study-1",
+    "programId": "prog-0066",
+    "name": "Study 1",
+    "enrollmentTarget": 120,
+    "enrollmentActual": 21,
+    "status": "Completed",
+    "startDate": "2021-03-04",
+    "estimatedCompletionDate": "2025-05-11"
+  },
+  {
+    "id": "prog-0066-study-2",
+    "programId": "prog-0066",
+    "name": "Study 2",
+    "enrollmentTarget": 434,
+    "enrollmentActual": 384,
+    "status": "Completed",
+    "startDate": "2023-04-09",
+    "estimatedCompletionDate": "2027-07-20"
+  },
+  {
+    "id": "prog-0066-study-3",
+    "programId": "prog-0066",
+    "name": "Study 3",
+    "enrollmentTarget": 144,
+    "enrollmentActual": 84,
+    "status": "Enrolling",
+    "startDate": "2023-04-05",
+    "estimatedCompletionDate": "2025-07-07"
+  },
+  {
+    "id": "prog-0066-study-4",
+    "programId": "prog-0066",
+    "name": "Study 4",
+    "enrollmentTarget": 391,
+    "enrollmentActual": 186,
+    "status": "Enrolling",
+    "startDate": "2023-05-15",
+    "estimatedCompletionDate": "2026-09-26"
+  },
+  {
+    "id": "prog-0066-study-5",
+    "programId": "prog-0066",
+    "name": "Study 5",
+    "enrollmentTarget": 199,
+    "enrollmentActual": 208,
+    "status": "Enrolling",
+    "startDate": "2022-05-03",
+    "estimatedCompletionDate": "2025-07-30"
+  },
+  {
+    "id": "prog-0067-study-1",
+    "programId": "prog-0067",
+    "name": "Study 1",
+    "enrollmentTarget": 297,
+    "enrollmentActual": 311,
+    "status": "Enrolling",
+    "startDate": "2021-11-13",
+    "estimatedCompletionDate": "2027-09-28"
+  },
+  {
+    "id": "prog-0067-study-2",
+    "programId": "prog-0067",
+    "name": "Study 2",
+    "enrollmentTarget": 136,
+    "enrollmentActual": 174,
+    "status": "Planned",
+    "startDate": "2023-08-18",
+    "estimatedCompletionDate": "2025-06-08"
+  },
+  {
+    "id": "prog-0067-study-3",
+    "programId": "prog-0067",
+    "name": "Study 3",
+    "enrollmentTarget": 70,
+    "enrollmentActual": 35,
+    "status": "Planned",
+    "startDate": "2022-12-11",
+    "estimatedCompletionDate": "2027-01-26"
+  },
+  {
+    "id": "prog-0067-study-4",
+    "programId": "prog-0067",
+    "name": "Study 4",
+    "enrollmentTarget": 237,
+    "enrollmentActual": 133,
+    "status": "Active",
+    "startDate": "2022-12-07",
+    "estimatedCompletionDate": "2025-06-12"
+  },
+  {
+    "id": "prog-0068-study-1",
+    "programId": "prog-0068",
+    "name": "Study 1",
+    "enrollmentTarget": 312,
+    "enrollmentActual": 41,
+    "status": "Planned",
+    "startDate": "2023-10-14",
+    "estimatedCompletionDate": "2027-11-23"
+  },
+  {
+    "id": "prog-0068-study-2",
+    "programId": "prog-0068",
+    "name": "Study 2",
+    "enrollmentTarget": 211,
+    "enrollmentActual": 233,
+    "status": "Active",
+    "startDate": "2021-02-14",
+    "estimatedCompletionDate": "2025-05-11"
+  },
+  {
+    "id": "prog-0068-study-3",
+    "programId": "prog-0068",
+    "name": "Study 3",
+    "enrollmentTarget": 51,
+    "enrollmentActual": 56,
+    "status": "Active",
+    "startDate": "2021-06-12",
+    "estimatedCompletionDate": "2025-01-18"
+  },
+  {
+    "id": "prog-0068-study-4",
+    "programId": "prog-0068",
+    "name": "Study 4",
+    "enrollmentTarget": 140,
+    "enrollmentActual": 141,
+    "status": "Planned",
+    "startDate": "2022-12-30",
+    "estimatedCompletionDate": "2027-04-28"
+  },
+  {
+    "id": "prog-0068-study-5",
+    "programId": "prog-0068",
+    "name": "Study 5",
+    "enrollmentTarget": 303,
+    "enrollmentActual": 4,
+    "status": "Active",
+    "startDate": "2021-05-27",
+    "estimatedCompletionDate": "2027-02-22"
+  },
+  {
+    "id": "prog-0069-study-1",
+    "programId": "prog-0069",
+    "name": "Study 1",
+    "enrollmentTarget": 50,
+    "enrollmentActual": 69,
+    "status": "Completed",
+    "startDate": "2021-10-22",
+    "estimatedCompletionDate": "2025-07-20"
+  },
+  {
+    "id": "prog-0069-study-2",
+    "programId": "prog-0069",
+    "name": "Study 2",
+    "enrollmentTarget": 488,
+    "enrollmentActual": 268,
+    "status": "Planned",
+    "startDate": "2021-09-23",
+    "estimatedCompletionDate": "2027-10-05"
+  },
+  {
+    "id": "prog-0069-study-3",
+    "programId": "prog-0069",
+    "name": "Study 3",
+    "enrollmentTarget": 442,
+    "enrollmentActual": 436,
+    "status": "Planned",
+    "startDate": "2022-02-14",
+    "estimatedCompletionDate": "2025-05-27"
+  },
+  {
+    "id": "prog-0069-study-4",
+    "programId": "prog-0069",
+    "name": "Study 4",
+    "enrollmentTarget": 343,
+    "enrollmentActual": 357,
+    "status": "On Hold",
+    "startDate": "2023-07-26",
+    "estimatedCompletionDate": "2027-04-06"
+  },
+  {
+    "id": "prog-0069-study-5",
+    "programId": "prog-0069",
+    "name": "Study 5",
+    "enrollmentTarget": 420,
+    "enrollmentActual": 245,
+    "status": "Enrolling",
+    "startDate": "2021-09-26",
+    "estimatedCompletionDate": "2026-03-07"
+  },
+  {
+    "id": "prog-0070-study-1",
+    "programId": "prog-0070",
+    "name": "Study 1",
+    "enrollmentTarget": 425,
+    "enrollmentActual": 285,
+    "status": "Completed",
+    "startDate": "2021-08-28",
+    "estimatedCompletionDate": "2026-12-05"
+  },
+  {
+    "id": "prog-0070-study-2",
+    "programId": "prog-0070",
+    "name": "Study 2",
+    "enrollmentTarget": 128,
+    "enrollmentActual": 64,
+    "status": "Completed",
+    "startDate": "2021-05-05",
+    "estimatedCompletionDate": "2025-01-23"
+  },
+  {
+    "id": "prog-0070-study-3",
+    "programId": "prog-0070",
+    "name": "Study 3",
+    "enrollmentTarget": 117,
+    "enrollmentActual": 96,
+    "status": "Active",
+    "startDate": "2022-11-11",
+    "estimatedCompletionDate": "2027-11-22"
+  },
+  {
+    "id": "prog-0070-study-4",
+    "programId": "prog-0070",
+    "name": "Study 4",
+    "enrollmentTarget": 186,
+    "enrollmentActual": 190,
+    "status": "Completed",
+    "startDate": "2021-11-14",
+    "estimatedCompletionDate": "2026-07-16"
+  },
+  {
+    "id": "prog-0071-study-1",
+    "programId": "prog-0071",
+    "name": "Study 1",
+    "enrollmentTarget": 138,
+    "enrollmentActual": 158,
+    "status": "Active",
+    "startDate": "2022-02-04",
+    "estimatedCompletionDate": "2026-04-30"
+  },
+  {
+    "id": "prog-0071-study-2",
+    "programId": "prog-0071",
+    "name": "Study 2",
+    "enrollmentTarget": 455,
+    "enrollmentActual": 46,
+    "status": "Planned",
+    "startDate": "2022-02-07",
+    "estimatedCompletionDate": "2027-10-25"
+  },
+  {
+    "id": "prog-0071-study-3",
+    "programId": "prog-0071",
+    "name": "Study 3",
+    "enrollmentTarget": 393,
+    "enrollmentActual": 94,
+    "status": "Planned",
+    "startDate": "2022-09-05",
+    "estimatedCompletionDate": "2026-11-13"
+  },
+  {
+    "id": "prog-0071-study-4",
+    "programId": "prog-0071",
+    "name": "Study 4",
+    "enrollmentTarget": 469,
+    "enrollmentActual": 324,
+    "status": "Active",
+    "startDate": "2023-06-11",
+    "estimatedCompletionDate": "2026-11-21"
+  },
+  {
+    "id": "prog-0071-study-5",
+    "programId": "prog-0071",
+    "name": "Study 5",
+    "enrollmentTarget": 142,
+    "enrollmentActual": 104,
+    "status": "Active",
+    "startDate": "2022-03-18",
+    "estimatedCompletionDate": "2026-08-20"
+  },
+  {
+    "id": "prog-0072-study-1",
+    "programId": "prog-0072",
+    "name": "Study 1",
+    "enrollmentTarget": 487,
+    "enrollmentActual": 512,
+    "status": "Enrolling",
+    "startDate": "2023-12-06",
+    "estimatedCompletionDate": "2027-06-22"
+  },
+  {
+    "id": "prog-0072-study-2",
+    "programId": "prog-0072",
+    "name": "Study 2",
+    "enrollmentTarget": 480,
+    "enrollmentActual": 228,
+    "status": "Enrolling",
+    "startDate": "2021-06-15",
+    "estimatedCompletionDate": "2027-03-04"
+  },
+  {
+    "id": "prog-0073-study-1",
+    "programId": "prog-0073",
+    "name": "Study 1",
+    "enrollmentTarget": 83,
+    "enrollmentActual": 121,
+    "status": "Planned",
+    "startDate": "2022-07-21",
+    "estimatedCompletionDate": "2027-11-08"
+  },
+  {
+    "id": "prog-0073-study-2",
+    "programId": "prog-0073",
+    "name": "Study 2",
+    "enrollmentTarget": 218,
+    "enrollmentActual": 56,
+    "status": "Planned",
+    "startDate": "2021-12-04",
+    "estimatedCompletionDate": "2025-08-02"
+  },
+  {
+    "id": "prog-0073-study-3",
+    "programId": "prog-0073",
+    "name": "Study 3",
+    "enrollmentTarget": 104,
+    "enrollmentActual": 18,
+    "status": "Active",
+    "startDate": "2021-04-12",
+    "estimatedCompletionDate": "2025-04-18"
+  },
+  {
+    "id": "prog-0073-study-4",
+    "programId": "prog-0073",
+    "name": "Study 4",
+    "enrollmentTarget": 241,
+    "enrollmentActual": 31,
+    "status": "Planned",
+    "startDate": "2023-01-21",
+    "estimatedCompletionDate": "2027-10-20"
+  },
+  {
+    "id": "prog-0074-study-1",
+    "programId": "prog-0074",
+    "name": "Study 1",
+    "enrollmentTarget": 91,
+    "enrollmentActual": 6,
+    "status": "Planned",
+    "startDate": "2022-01-28",
+    "estimatedCompletionDate": "2026-11-11"
+  },
+  {
+    "id": "prog-0074-study-2",
+    "programId": "prog-0074",
+    "name": "Study 2",
+    "enrollmentTarget": 328,
+    "enrollmentActual": 39,
+    "status": "Enrolling",
+    "startDate": "2023-10-02",
+    "estimatedCompletionDate": "2025-06-02"
+  },
+  {
+    "id": "prog-0074-study-3",
+    "programId": "prog-0074",
+    "name": "Study 3",
+    "enrollmentTarget": 180,
+    "enrollmentActual": 73,
+    "status": "Planned",
+    "startDate": "2022-07-22",
+    "estimatedCompletionDate": "2025-01-23"
+  },
+  {
+    "id": "prog-0074-study-4",
+    "programId": "prog-0074",
+    "name": "Study 4",
+    "enrollmentTarget": 92,
+    "enrollmentActual": 0,
+    "status": "Active",
+    "startDate": "2022-06-07",
+    "estimatedCompletionDate": "2026-06-19"
+  },
+  {
+    "id": "prog-0074-study-5",
+    "programId": "prog-0074",
+    "name": "Study 5",
+    "enrollmentTarget": 484,
+    "enrollmentActual": 375,
+    "status": "Planned",
+    "startDate": "2022-09-28",
+    "estimatedCompletionDate": "2026-06-02"
+  },
+  {
+    "id": "prog-0075-study-1",
+    "programId": "prog-0075",
+    "name": "Study 1",
+    "enrollmentTarget": 273,
+    "enrollmentActual": 70,
+    "status": "Planned",
+    "startDate": "2021-01-06",
+    "estimatedCompletionDate": "2027-03-14"
+  },
+  {
+    "id": "prog-0075-study-2",
+    "programId": "prog-0075",
+    "name": "Study 2",
+    "enrollmentTarget": 196,
+    "enrollmentActual": 193,
+    "status": "Active",
+    "startDate": "2022-09-04",
+    "estimatedCompletionDate": "2025-01-11"
+  },
+  {
+    "id": "prog-0075-study-3",
+    "programId": "prog-0075",
+    "name": "Study 3",
+    "enrollmentTarget": 316,
+    "enrollmentActual": 161,
+    "status": "Enrolling",
+    "startDate": "2023-02-14",
+    "estimatedCompletionDate": "2025-03-18"
+  }
+]
