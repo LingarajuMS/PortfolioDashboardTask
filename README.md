@@ -265,14 +265,6 @@ WCAG 2.1 Level AA compliant:
 - `Esc` - Close modals/panels
 - `Arrow Keys` - Navigate grid
 
-## Documentation
-
-Comprehensive documentation is available in the `/docs` folder:
-
-- **[API.md](docs/API.md)** - API functions, data models, and usage
-- **[COMPONENTS.md](docs/COMPONENTS.md)** - Component props, examples, and patterns
-- **[ARCHITECTURE.md](docs/ARCHITECTURE.md)** - Design decisions, patterns, and structure
-
 ## Deployment
 
 ### Vercel (Recommended)
